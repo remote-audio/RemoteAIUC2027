@@ -56,7 +56,7 @@ function updateScheduleProgress(now = new Date()) {
     badge.title = row.dataset.source === 'tentative' ? 'Provisional competition date' : 'ICME conference date';
   });
   let phase = 'Preparation';
-  if (today >= '2027-01-18') phase = 'Challenge open';
+  if (today >= '2026-12-10') phase = 'Resources available';
   if (today >= '2027-02-01') phase = 'Evaluation open';
   if (today > '2027-04-01') phase = 'Paper preparation';
   if (today > '2027-04-15') phase = 'Paper review';
