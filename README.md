@@ -1,1 +1,1 @@
-# RSAIU-Challenge
+# RemoteAIUC 2027
