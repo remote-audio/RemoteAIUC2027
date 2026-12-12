@@ -53,7 +53,7 @@ function updateScheduleProgress(now = new Date()) {
     const badge = row.querySelector('.date-badge');
     badge.className = 'date-badge ' + state;
     badge.textContent = { passed: 'Passed', today: 'Today', next: 'Next', upcoming: 'Upcoming' }[state];
-    badge.title = row.dataset.source === 'tentative' ? 'Provisional competition date' : 'ICME conference date';
+    badge.title = row.dataset.source === 'organizer' ? 'Competition date' : 'ICME conference date';
   });
   let phase = 'Preparation';
   if (today >= '2026-12-10') phase = 'Resources available';
